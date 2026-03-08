@@ -10,7 +10,9 @@ export default function Profile() {
       <h2>Samuel Alexandre</h2>
 
       <p>
-        Estudante Sistema para internet
+        Estudante Sistema para internet terceiro periodo 
+      </p>
+      <p>
         "Another day, another chance"
       </p>
     </div>
